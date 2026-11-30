@@ -1,6 +1,6 @@
 {
   "projectKey": "jav76_hyperdu_205c3499-2670-4991-8a9a-29c5f76e3d9f",
-  "generatedAt": "2026-11-21T17:44:57Z",
+  "generatedAt": "2026-11-30T17:59:35Z",
   "qualityGate": {
     "status": "OK",
     "conditions": [
@@ -50,8 +50,8 @@
     "alert_status": "OK",
     "software_quality_reliability_issues": "0",
     "ncloc": "14455",
-    "software_quality_reliability_rating": "1.0",
     "software_quality_maintainability_issues": "69",
+    "software_quality_reliability_rating": "1.0",
     "vulnerabilities": "1",
     "software_quality_maintainability_rating": "1.0"
   },
