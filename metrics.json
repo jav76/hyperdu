@@ -1,6 +1,6 @@
 {
   "projectKey": "jav76_hyperdu_205c3499-2670-4991-8a9a-29c5f76e3d9f",
-  "generatedAt": "2026-11-30T18:09:21Z",
+  "generatedAt": "2026-11-30T18:16:58Z",
   "qualityGate": {
     "status": "OK",
     "conditions": [
@@ -9,14 +9,14 @@
         "metricKey": "new_coverage",
         "comparator": "LT",
         "errorThreshold": "50",
-        "actualValue": "61.2"
+        "actualValue": "60.7"
       },
       {
         "status": "OK",
         "metricKey": "new_duplicated_lines_density",
         "comparator": "GT",
         "errorThreshold": "5",
-        "actualValue": "0.43962"
+        "actualValue": "0.43754"
       },
       {
         "status": "OK",
@@ -35,7 +35,7 @@
     ]
   },
   "measures": {
-    "coverage": "59.6",
+    "coverage": "59.1",
     "reliability_rating": "1.0",
     "duplicated_lines_density": "0.6",
     "code_smells": "69",
@@ -49,7 +49,7 @@
     "bugs": "0",
     "alert_status": "OK",
     "software_quality_reliability_issues": "0",
-    "ncloc": "14455",
+    "ncloc": "14528",
     "software_quality_maintainability_issues": "69",
     "software_quality_reliability_rating": "1.0",
     "vulnerabilities": "1",
